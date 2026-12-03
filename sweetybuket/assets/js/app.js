@@ -49,15 +49,17 @@
   /* Responsive picture from pre-cropped derivatives (scripts/sweety_assets.py).
      The crop is decided per photo at build time, so the frame ratio always
      equals the image ratio: object-fit never has to cut anything. */
+  /* asset root: '' on the shop site, '../sweetybuket/' on the demo copy */
+  var BASE = window.SB_BASE || '';
   var CARD_SIZES = '(min-width: 1100px) 30vw, (min-width: 600px) 46vw, 92vw';
   function srcset(name, v, ext) {
     var ws = ((window.SB_IMG || {})[name] || {})[v] || [];
-    return ws.map(function (w) { return 'assets/optimized/' + name + '-' + v + '-' + w + '.' + ext + ' ' + w + 'w'; }).join(', ');
+    return ws.map(function (w) { return BASE + 'assets/optimized/' + name + '-' + v + '-' + w + '.' + ext + ' ' + w + 'w'; }).join(', ');
   }
   function fallback(name, v) {
     var ws = ((window.SB_IMG || {})[name] || {})[v] || [800];
     var w = ws.filter(function (x) { return x <= 800; }).pop() || ws[0];
-    return 'assets/optimized/' + name + '-' + v + '-' + w + '.jpg';
+    return BASE + 'assets/optimized/' + name + '-' + v + '-' + w + '.jpg';
   }
   function picture(name, alt, opts) {
     opts = opts || {};
@@ -213,7 +215,7 @@
     if (!box || !D.REELS) return;
     D.REELS.forEach(function (r) {
       var f = el('figure', 'reel rv');
-      f.innerHTML = '<video muted loop playsinline preload="none" data-poster="assets/video/' + r.file + '.jpg"><source src="assets/video/' + r.file + '.mp4" type="video/mp4"></video>' +
+      f.innerHTML = '<video muted loop playsinline preload="none" data-poster="' + BASE + 'assets/video/' + r.file + '.jpg"><source src="' + BASE + 'assets/video/' + r.file + '.mp4" type="video/mp4"></video>' +
         '<figcaption class="reel-cap">' + esc(r.title) + '</figcaption>';
       box.appendChild(f);
     });

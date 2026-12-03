@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SweetyBuket — цветы и клубника в шоколаде с доставкой по Москве</title>
+<meta name="description" content="SweetyBuket — букеты из роз и пионов, монобукеты, корзины, цветы в коробке и клубника в шоколаде. Доставка по Москве и МО, заказы круглосуточно.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://xugushik-source.github.io/flowers/sweetybuket/">
+<meta name="theme-color" content="#140E11">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SweetyBuket">
+<meta property="og:title" content="SweetyBuket — позвольте цветам говорить за вас">
+<meta property="og:description" content="Цветы и клубника в шоколаде с доставкой по Москве и области. Заказы круглосуточно.">
+<meta property="og:url" content="https://xugushik-source.github.io/flowers/sweetybuket/">
+<meta property="og:image" content="https://xugushik-source.github.io/flowers/sweetybuket/assets/optimized/hero-d-1300.jpg">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23140E11'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-style='italic' text-anchor='middle' fill='%23D9A3AE'%3ESB%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" type="image/avif" media="(max-width: 899px)" imagesrcset="../sweetybuket/assets/optimized/hero-m-640.avif 640w, ../sweetybuket/assets/optimized/hero-m-960.avif 960w, ../sweetybuket/assets/optimized/hero-m-1280.avif 1280w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" media="(min-width: 900px)" imagesrcset="../sweetybuket/assets/optimized/hero-d-900.avif 900w, ../sweetybuket/assets/optimized/hero-d-1300.avif 1300w, ../sweetybuket/assets/optimized/hero-d-1800.avif 1800w" imagesizes="55vw" fetchpriority="high">
+<link rel="stylesheet" href="../sweetybuket/assets/css/fonts.css?v=20261203-1">
+<link rel="stylesheet" href="../sweetybuket/assets/css/site.css?v=20261203-1">
+<link rel="stylesheet" href="../sweetybuket/assets/css/sweety.css?v=20261203-1">
+<script>
+  /* Progressive enhancement: the curtain and scroll reveals only run while JS
+     is healthy. Without JS nothing is hidden; if app.js fails to load or
+     throws during boot, the page drops to a static, fully visible state. */
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    var nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {};
+    /* curtain on every fresh load and reload, not on back/forward */
+    if (nav.type !== 'back_forward') d.classList.add('intro-pending');
+    function staticMode() {
+      if (window.LF_READY) return;
+      d.classList.remove('js', 'intro-pending', 'intro-leaving');
+      d.classList.add('intro-done');
+    }
+    window.addEventListener('error', staticMode);
+    setTimeout(staticMode, 3500);
+  })();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Florist","name":"SweetyBuket","telephone":"+995591244075","address":{"@type":"PostalAddress","addressLocality":"Москва","addressCountry":"RU"},"openingHours":"Mo-Su 00:00-24:00","areaServed":"Москва и Московская область","url":"https://xugushik-source.github.io/flowers/sweetybuket/","sameAs":["https://www.instagram.com/sweetybuket/"]}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#catalog">К каталогу</a>
+
+<!-- ============ OPENING: two wine panels part to reveal the hero ============ -->
+<div class="opening" id="opening" aria-hidden="true">
+  <div class="op-panel op-l"></div>
+  <div class="op-panel op-r"></div>
+  <div class="op-mark">
+    <span class="op-line"></span>
+    <span class="op-name"><span class="mask"><span class="mask-in">SweetyBuket</span></span></span>
+    <span class="op-sub"><span class="mask"><span class="mask-in">Москва</span></span></span>
+  </div>
+</div>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr is-over" id="hdr">
+  <a class="hdr-logo" href="#top" data-nav="top">SweetyBuket</a>
+  <nav class="hdr-nav" aria-label="Основные разделы">
+    <a href="#catalog" data-nav="catalog">Букеты</a>
+    <a href="#gifts" data-nav="gifts">Цветы + клубника</a>
+    <a href="#delivery" data-nav="delivery">Доставка</a>
+  </nav>
+  <div class="hdr-right">
+    <button class="hdr-cart" id="hdrCart" type="button" aria-label="Корзина" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="hdr-count" id="hdrCount">0</span>
+    </button>
+    <button class="hdr-menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="hdr-menu-lbl">Меню</span>
+      <span class="burger" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav class="menu-nav" aria-label="Разделы">
+    <a href="#occasions" data-nav="occasions"><span>Повод</span></a>
+    <a href="#catalog" data-nav="catalog"><span>Букеты</span></a>
+    <a href="#gifts" data-nav="gifts"><span>Цветы + клубника</span></a>
+    <a href="#reels" data-nav="reels"><span>Видео</span></a>
+    <a href="#delivery" data-nav="delivery"><span>Доставка</span></a>
+    <a href="#contacts" data-nav="contacts"><span>Контакты</span></a>
+  </nav>
+  <div class="menu-foot">
+        <a class="menu-wa" href="https://t.me/+995591244075" target="_blank" rel="noopener">Telegram</a>
+    <a class="menu-wa" href="https://www.instagram.com/sweetybuket/" target="_blank" rel="noopener">Instagram*</a>
+  </div>
+</div>
+
+<main id="top" class="main">
+
+  <!-- ============ HERO: photo decides the layout ============ -->
+  <section class="hero" aria-labelledby="heroTtl">
+    <div class="hero-media"><picture class="hero-pic"><source media="(min-width: 900px)" type="image/avif" srcset="../sweetybuket/assets/optimized/hero-d-900.avif 900w, ../sweetybuket/assets/optimized/hero-d-1300.avif 1300w, ../sweetybuket/assets/optimized/hero-d-1800.avif 1800w" sizes="55vw"><source media="(min-width: 900px)" type="image/webp" srcset="../sweetybuket/assets/optimized/hero-d-900.webp 900w, ../sweetybuket/assets/optimized/hero-d-1300.webp 1300w, ../sweetybuket/assets/optimized/hero-d-1800.webp 1800w" sizes="55vw"><source media="(min-width: 900px)" srcset="../sweetybuket/assets/optimized/hero-d-900.jpg 900w, ../sweetybuket/assets/optimized/hero-d-1300.jpg 1300w, ../sweetybuket/assets/optimized/hero-d-1800.jpg 1800w" sizes="55vw"><source type="image/avif" srcset="../sweetybuket/assets/optimized/hero-m-640.avif 640w, ../sweetybuket/assets/optimized/hero-m-960.avif 960w, ../sweetybuket/assets/optimized/hero-m-1280.avif 1280w, ../sweetybuket/assets/optimized/hero-m-1600.avif 1600w" sizes="100vw"><source type="image/webp" srcset="../sweetybuket/assets/optimized/hero-m-640.webp 640w, ../sweetybuket/assets/optimized/hero-m-960.webp 960w, ../sweetybuket/assets/optimized/hero-m-1280.webp 1280w, ../sweetybuket/assets/optimized/hero-m-1600.webp 1600w" sizes="100vw"><img src="../sweetybuket/assets/optimized/hero-m-960.jpg" srcset="../sweetybuket/assets/optimized/hero-m-640.jpg 640w, ../sweetybuket/assets/optimized/hero-m-960.jpg 960w, ../sweetybuket/assets/optimized/hero-m-1280.jpg 1280w, ../sweetybuket/assets/optimized/hero-m-1600.jpg 1600w" sizes="100vw" alt="Девушка с букетом из 51 розового пиона" width="1200" height="1600" fetchpriority="high" decoding="async"></picture></div>
+    <div class="hero-text">
+      <p class="hero-eyebrow"><span class="mask"><span class="mask-in" style="--d:0ms">Цветы · Клубника в шоколаде · Москва</span></span></p>
+      <h1 class="hero-ttl" id="heroTtl">
+        <span class="hero-brand"><span class="mask"><span class="mask-in" style="--d:80ms">SweetyBuket</span></span></span>
+        <span class="mask"><span class="mask-in" style="--d:220ms">Позвольте цветам</span></span>
+        <span class="mask"><span class="mask-in" style="--d:340ms">говорить за вас.</span></span>
+      </h1>
+      <p class="hero-sub"><span class="mask"><span class="mask-in" style="--d:480ms">Заказы круглосуточно. Доставка по Москве и области.</span></span></p>
+      <a class="btn btn-light hero-cta" id="chooseBouquetBtn" href="#catalog" aria-haspopup="dialog">Выбрать букет</a>
+    </div>
+  </section>
+
+  <!-- ============ OCCASIONS ============ -->
+  <section class="sec sec-occasions" id="occasions" aria-labelledby="occTtl">
+    <div class="sec-head">
+      <h2 class="h-xl" id="occTtl" data-reveal-text>Для какого момента?</h2>
+      <p class="lead" data-reveal>Выберите повод — покажем подходящие букеты.</p>
+    </div>
+    <div class="occ-grid" id="occGrid"></div>
+  </section>
+
+  <!-- ============ SIGNATURE ============ -->
+  <section class="sec sec-featured" id="featured" aria-labelledby="featTtl">
+    <div class="sec-head sec-head-row">
+      <h2 class="h-xl" id="featTtl" data-reveal-text>Любимые букеты</h2>
+      <p class="lead" data-reveal>По реакции подписчиков в Instagram*.</p>
+    </div>
+    <div class="feat-grid" id="featGrid"></div>
+  </section>
+
+  <!-- ============ BRAND IMAGE ============ -->
+  <section class="brand-band" aria-label="Корзины SweetyBuket">
+    <div class="brand-media" data-reveal-img><picture class="brand-pic"><source media="(min-width: 768px)" type="image/avif" srcset="../sweetybuket/assets/optimized/brand-d-1000.avif 1000w, ../sweetybuket/assets/optimized/brand-d-1440.avif 1440w" sizes="(min-width: 1600px) 1440px, 100vw"><source media="(min-width: 768px)" type="image/webp" srcset="../sweetybuket/assets/optimized/brand-d-1000.webp 1000w, ../sweetybuket/assets/optimized/brand-d-1440.webp 1440w" sizes="(min-width: 1600px) 1440px, 100vw"><source media="(min-width: 768px)" srcset="../sweetybuket/assets/optimized/brand-d-1000.jpg 1000w, ../sweetybuket/assets/optimized/brand-d-1440.jpg 1440w" sizes="(min-width: 1600px) 1440px, 100vw"><source type="image/avif" srcset="../sweetybuket/assets/optimized/brand-m-600.avif 600w, ../sweetybuket/assets/optimized/brand-m-900.avif 900w" sizes="100vw"><source type="image/webp" srcset="../sweetybuket/assets/optimized/brand-m-600.webp 600w, ../sweetybuket/assets/optimized/brand-m-900.webp 900w" sizes="100vw"><img src="../sweetybuket/assets/optimized/brand-m-900.jpg" srcset="../sweetybuket/assets/optimized/brand-m-600.jpg 600w, ../sweetybuket/assets/optimized/brand-m-900.jpg 900w" sizes="100vw" alt="Две большие корзины с розовыми розами и пионами" width="1440" height="810" loading="lazy" decoding="async"></picture></div>
+    <p class="brand-line" data-reveal>«Необъятные корзины»</p>
+  </section>
+
+  <!-- ============ FLOWERS + STRAWBERRIES ============ -->
+  <section class="sec sec-gifts" id="gifts" aria-labelledby="giftTtl">
+    <div class="gift-lead">
+      <div class="gift-lead-media" data-reveal-img><picture><source type="image/avif" srcset="../sweetybuket/assets/optimized/gift-lead-v-600.avif 600w, ../sweetybuket/assets/optimized/gift-lead-v-1000.avif 1000w, ../sweetybuket/assets/optimized/gift-lead-v-1400.avif 1400w" sizes="(min-width: 900px) 42vw, 100vw"><source type="image/webp" srcset="../sweetybuket/assets/optimized/gift-lead-v-600.webp 600w, ../sweetybuket/assets/optimized/gift-lead-v-1000.webp 1000w, ../sweetybuket/assets/optimized/gift-lead-v-1400.webp 1400w" sizes="(min-width: 900px) 42vw, 100vw"><img src="../sweetybuket/assets/optimized/gift-lead-v-1000.jpg" srcset="../sweetybuket/assets/optimized/gift-lead-v-600.jpg 600w, ../sweetybuket/assets/optimized/gift-lead-v-1000.jpg 1000w, ../sweetybuket/assets/optimized/gift-lead-v-1400.jpg 1400w" sizes="(min-width: 900px) 42vw, 100vw" alt="Букет из эустомы и сердце из клубники в шоколаде" width="1000" height="1333" loading="lazy" decoding="async"></picture></div>
+      <div class="gift-lead-text">
+        <p class="eyebrow" data-reveal>Подарок целиком</p>
+        <h2 class="h-xl" id="giftTtl" data-reveal-text>Цветы<br>и клубника<br>в шоколаде</h2>
+        <p class="lead" data-reveal>Букет и сладкий подарок в одном заказе. Состав и наполнение подберём под ваш повод.</p>
+      </div>
+    </div>
+    <div class="gift-grid" id="giftGrid"></div>
+  </section>
+
+  <!-- ============ CATALOG ============ -->
+  <section class="sec sec-catalog" id="catalog" aria-labelledby="catTtl">
+    <div class="sec-head">
+      <h2 class="h-xl" id="catTtl" data-reveal-text>Все букеты</h2>
+    </div>
+    <div class="catbar" id="catbar">
+      <div class="catbar-scroll" id="catbarScroll" role="tablist" aria-label="Категории"></div>
+    </div>
+    <div class="filter-chip" id="occChip" hidden></div>
+    <div class="grid" id="grid" aria-live="polite"></div>
+  </section>
+
+  <!-- ============ EDITORIAL STORY ============ -->
+  <section class="story2" aria-labelledby="storyTtl">
+    <div class="st-a" data-reveal-img><picture><source type="image/avif" srcset="../sweetybuket/assets/optimized/story-basket-v-600.avif 600w, ../sweetybuket/assets/optimized/story-basket-v-1000.avif 1000w, ../sweetybuket/assets/optimized/story-basket-v-1400.avif 1400w" sizes="(min-width: 900px) 40vw, 100vw"><source type="image/webp" srcset="../sweetybuket/assets/optimized/story-basket-v-600.webp 600w, ../sweetybuket/assets/optimized/story-basket-v-1000.webp 1000w, ../sweetybuket/assets/optimized/story-basket-v-1400.webp 1400w" sizes="(min-width: 900px) 40vw, 100vw"><img src="../sweetybuket/assets/optimized/story-basket-v-1000.jpg" srcset="../sweetybuket/assets/optimized/story-basket-v-600.jpg 600w, ../sweetybuket/assets/optimized/story-basket-v-1000.jpg 1000w, ../sweetybuket/assets/optimized/story-basket-v-1400.jpg 1400w" sizes="(min-width: 900px) 40vw, 100vw" alt="Девушка с весенней корзиной цветов" width="1000" height="1333" loading="lazy" decoding="async"></picture></div>
+    <div class="st-text">
+      <h2 class="h-xl" id="storyTtl" data-reveal-text>Индивидуальность<br>— наш почерк</h2>
+      <p class="lead" data-reveal>Любовь, трепет, душа вложены в каждую композицию.</p>
+    </div>
+    <div class="st-b" data-reveal-img><picture><source type="image/avif" srcset="../sweetybuket/assets/optimized/story-two-v-600.avif 600w, ../sweetybuket/assets/optimized/story-two-v-1000.avif 1000w, ../sweetybuket/assets/optimized/story-two-v-1400.avif 1400w" sizes="(min-width: 900px) 30vw, 70vw"><source type="image/webp" srcset="../sweetybuket/assets/optimized/story-two-v-600.webp 600w, ../sweetybuket/assets/optimized/story-two-v-1000.webp 1000w, ../sweetybuket/assets/optimized/story-two-v-1400.webp 1400w" sizes="(min-width: 900px) 30vw, 70vw"><img src="../sweetybuket/assets/optimized/story-two-v-1000.jpg" srcset="../sweetybuket/assets/optimized/story-two-v-600.jpg 600w, ../sweetybuket/assets/optimized/story-two-v-1000.jpg 1000w, ../sweetybuket/assets/optimized/story-two-v-1400.jpg 1400w" sizes="(min-width: 900px) 30vw, 70vw" alt="Девушка с двумя букетами" width="1000" height="1250" loading="lazy" decoding="async"></picture></div>
+    <div class="st-c" data-reveal-img><picture><source type="image/avif" srcset="../sweetybuket/assets/optimized/story-tulips-v-600.avif 600w, ../sweetybuket/assets/optimized/story-tulips-v-1000.avif 1000w" sizes="(min-width: 900px) 24vw, 56vw"><source type="image/webp" srcset="../sweetybuket/assets/optimized/story-tulips-v-600.webp 600w, ../sweetybuket/assets/optimized/story-tulips-v-1000.webp 1000w" sizes="(min-width: 900px) 24vw, 56vw"><img src="../sweetybuket/assets/optimized/story-tulips-v-1000.jpg" srcset="../sweetybuket/assets/optimized/story-tulips-v-600.jpg 600w, ../sweetybuket/assets/optimized/story-tulips-v-1000.jpg 1000w" sizes="(min-width: 900px) 24vw, 56vw" alt="Букет розовых тюльпанов" width="1000" height="1250" loading="lazy" decoding="async"></picture></div>
+  </section>
+
+  <!-- ============ REELS ============ -->
+  <section class="sec sec-reels" id="reels" aria-labelledby="reelTtl">
+    <div class="sec-head">
+      <h2 class="h-xl" id="reelTtl" data-reveal-text>Букеты в движении</h2>
+    </div>
+    <div class="reels" id="reelBox"></div>
+  </section>
+
+  <!-- ============ DELIVERY ============ -->
+  <section class="sec sec-delivery" id="delivery" aria-labelledby="delTtl">
+    <div class="sec-head">
+      <h2 class="h-xl" id="delTtl" data-reveal-text>Доставим по Москве<br>и области</h2>
+      <p class="lead" data-reveal>Выберите букет, укажите адрес и время. Цену и детали подтвердим в переписке или по телефону.</p>
+    </div>
+    <ol class="steps" data-stagger>
+      <li><span class="step-n">01</span><span class="step-t">Выберите</span></li>
+      <li><span class="step-n">02</span><span class="step-t">Укажите время</span></li>
+      <li><span class="step-n">03</span><span class="step-t">Мы доставим</span></li>
+    </ol>
+    <p class="del-note" data-reveal id="delNote"></p>
+  </section>
+
+  <!-- ============ INSTAGRAM ============ -->
+  <section class="sec sec-ig" aria-labelledby="igTtl">
+    <div class="sec-head sec-head-row">
+      <h2 class="h-xl" id="igTtl" data-reveal-text>@sweetybuket</h2>
+      <a class="btn btn-ghost" href="https://www.instagram.com/sweetybuket/" target="_blank" rel="noopener">Больше в Instagram*</a>
+    </div>
+    <div class="ig-grid" data-stagger><a class="ig-tile" href="https://www.instagram.com/sweetybuket/" target="_blank" rel="noopener" aria-label="Открыть Instagram* @sweetybuket"><picture><source type="image/avif" srcset="../sweetybuket/assets/optimized/ig-1-sq-400.avif 400w, ../sweetybuket/assets/optimized/ig-1-sq-700.avif 700w" sizes="(min-width: 768px) 16vw, 33vw"><source type="image/webp" srcset="../sweetybuket/assets/optimized/ig-1-sq-400.webp 400w, ../sweetybuket/assets/optimized/ig-1-sq-700.webp 700w" sizes="(min-width: 768px) 16vw, 33vw"><img src="../sweetybuket/assets/optimized/ig-1-sq-700.jpg" srcset="../sweetybuket/assets/optimized/ig-1-sq-400.jpg 400w, ../sweetybuket/assets/optimized/ig-1-sq-700.jpg 700w" sizes="(min-width: 768px) 16vw, 33vw" alt="" width="700" height="700" loading="lazy" decoding="async"></picture></a><a class="ig-tile" href="https://www.instagram.com/sweetybuket/" target="_blank" rel="noopener" aria-label="Открыть Instagram* @sweetybuket"><picture><source type="image/avif" srcset="../sweetybuket/assets/optimized/ig-2-sq-400.avif 400w, ../sweetybuket/assets/optimized/ig-2-sq-700.avif 700w" sizes="(min-width: 768px) 16vw, 33vw"><source type="image/webp" srcset="../sweetybuket/assets/optimized/ig-2-sq-400.webp 400w, ../sweetybuket/assets/optimized/ig-2-sq-700.webp 700w" sizes="(min-width: 768px) 16vw, 33vw"><img src="../sweetybuket/assets/optimized/ig-2-sq-700.jpg" srcset="../sweetybuket/assets/optimized/ig-2-sq-400.jpg 400w, ../sweetybuket/assets/optimized/ig-2-sq-700.jpg 700w" sizes="(min-width: 768px) 16vw, 33vw" alt="" width="700" height="700" loading="lazy" decoding="async"></picture></a><a class="ig-tile" href="https://www.instagram.com/sweetybuket/" target="_blank" rel="noopener" aria-label="Открыть Instagram* @sweetybuket"><picture><source type="image/avif" srcset="../sweetybuket/assets/optimized/ig-3-sq-400.avif 400w, ../sweetybuket/assets/optimized/ig-3-sq-700.avif 700w" sizes="(min-width: 768px) 16vw, 33vw"><source type="image/webp" srcset="../sweetybuket/assets/optimized/ig-3-sq-400.webp 400w, ../sweetybuket/assets/optimized/ig-3-sq-700.webp 700w" sizes="(min-width: 768px) 16vw, 33vw"><img src="../sweetybuket/assets/optimized/ig-3-sq-700.jpg" srcset="../sweetybuket/assets/optimized/ig-3-sq-400.jpg 400w, ../sweetybuket/assets/optimized/ig-3-sq-700.jpg 700w" sizes="(min-width: 768px) 16vw, 33vw" alt="" width="700" height="700" loading="lazy" decoding="async"></picture></a><a class="ig-tile" href="https://www.instagram.com/sweetybuket/" target="_blank" rel="noopener" aria-label="Открыть Instagram* @sweetybuket"><picture><source type="image/avif" srcset="../sweetybuket/assets/optimized/ig-4-sq-400.avif 400w, ../sweetybuket/assets/optimized/ig-4-sq-700.avif 700w" sizes="(min-width: 768px) 16vw, 33vw"><source type="image/webp" srcset="../sweetybuket/assets/optimized/ig-4-sq-400.webp 400w, ../sweetybuket/assets/optimized/ig-4-sq-700.webp 700w" sizes="(min-width: 768px) 16vw, 33vw"><img src="../sweetybuket/assets/optimized/ig-4-sq-700.jpg" srcset="../sweetybuket/assets/optimized/ig-4-sq-400.jpg 400w, ../sweetybuket/assets/optimized/ig-4-sq-700.jpg 700w" sizes="(min-width: 768px) 16vw, 33vw" alt="" width="700" height="700" loading="lazy" decoding="async"></picture></a><a class="ig-tile" href="https://www.instagram.com/sweetybuket/" target="_blank" rel="noopener" aria-label="Открыть Instagram* @sweetybuket"><picture><source type="image/avif" srcset="../sweetybuket/assets/optimized/ig-5-sq-400.avif 400w, ../sweetybuket/assets/optimized/ig-5-sq-700.avif 700w" sizes="(min-width: 768px) 16vw, 33vw"><source type="image/webp" srcset="../sweetybuket/assets/optimized/ig-5-sq-400.webp 400w, ../sweetybuket/assets/optimized/ig-5-sq-700.webp 700w" sizes="(min-width: 768px) 16vw, 33vw"><img src="../sweetybuket/assets/optimized/ig-5-sq-700.jpg" srcset="../sweetybuket/assets/optimized/ig-5-sq-400.jpg 400w, ../sweetybuket/assets/optimized/ig-5-sq-700.jpg 700w" sizes="(min-width: 768px) 16vw, 33vw" alt="" width="700" height="700" loading="lazy" decoding="async"></picture></a><a class="ig-tile" href="https://www.instagram.com/sweetybuket/" target="_blank" rel="noopener" aria-label="Открыть Instagram* @sweetybuket"><picture><source type="image/avif" srcset="../sweetybuket/assets/optimized/ig-6-sq-400.avif 400w, ../sweetybuket/assets/optimized/ig-6-sq-700.avif 700w" sizes="(min-width: 768px) 16vw, 33vw"><source type="image/webp" srcset="../sweetybuket/assets/optimized/ig-6-sq-400.webp 400w, ../sweetybuket/assets/optimized/ig-6-sq-700.webp 700w" sizes="(min-width: 768px) 16vw, 33vw"><img src="../sweetybuket/assets/optimized/ig-6-sq-700.jpg" srcset="../sweetybuket/assets/optimized/ig-6-sq-400.jpg 400w, ../sweetybuket/assets/optimized/ig-6-sq-700.jpg 700w" sizes="(min-width: 768px) 16vw, 33vw" alt="" width="700" height="700" loading="lazy" decoding="async"></picture></a></div>
+  </section>
+
+</main>
+
+<footer class="ftr" id="contacts">
+  <div class="ftr-logo">SweetyBuket</div>
+  <p class="ftr-ru">Свити Букет</p>
+  <p class="ftr-line">Цветы и клубника в шоколаде · Москва и МО</p>
+  <p class="ftr-line">Заказы принимаем круглосуточно</p>
+  <div class="ftr-links">
+        <a href="https://t.me/+995591244075" target="_blank" rel="noopener">Telegram</a>
+    <a href="tel:+995591244075">+995 591 24 40 75</a>
+        <a href="https://www.instagram.com/sweetybuket/" target="_blank" rel="noopener">Instagram*</a>
+  </div>
+  <div class="ftr-legal">
+    <p id="sellerInfo" class="ftr-seller"></p>
+    <nav class="ftr-docs" aria-label="Документы">
+      <a href="../sweetybuket/politika.html">Политика обработки персональных данных</a>
+      <a href="../sweetybuket/soglasie.html">Согласие на обработку персональных данных</a>
+      <a href="../sweetybuket/usloviya.html">Условия заказа, доставки и возврата</a>
+    </nav>
+    <p class="ftr-note">* Instagram принадлежит компании Meta Platforms Inc., деятельность которой признана экстремистской и запрещена на территории Российской Федерации.</p>
+  </div>
+  <p class="ftr-copy">© SweetyBuket</p>
+</footer>
+
+<!-- ============ CART BAR ============ -->
+<div class="cartbar" id="cartbar" hidden>
+  <button class="cartbar-btn" id="cartbarBtn" type="button">
+    <span class="cartbar-info"><span id="cbCount">0</span><span class="cartbar-sep">·</span><span id="cbSum">0</span></span>
+    <span class="cartbar-cta">Оформить <span aria-hidden="true">→</span></span>
+  </button>
+</div>
+
+<!-- ============ PRODUCT SHEET ============ -->
+<div class="sheet-wrap" id="pSheet" hidden>
+  <div class="sheet-ov" data-close></div>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="psName">
+    <button class="sheet-x" type="button" data-close aria-label="Закрыть">×</button>
+    <div class="sheet-scroll">
+      <div class="ps-img"><picture><source id="psSrcAvif" type="image/avif"><source id="psSrcWebp" type="image/webp"><img id="psImg" alt="" width="1200" height="1500"></picture></div>
+      <div class="ps-body">
+        <p class="ps-no" id="psNo"></p>
+        <h2 class="ps-name" id="psName"></h2>
+        <p class="ps-desc" id="psDesc"></p>
+        <ul class="ps-items" id="psItems" hidden></ul>
+        <div class="ps-price" id="psPrice"></div>
+
+        <div class="ps-block" id="psCardBlock">
+          <label class="toggle">
+            <input type="checkbox" id="psCard">
+            <span class="toggle-ui" aria-hidden="true"></span>
+            <span class="toggle-lbl">Добавить записку</span>
+          </label>
+          <div class="ps-cardtext" id="psCardWrap" hidden>
+            <label class="f-lbl" for="psCardText">Текст записки</label>
+            <textarea class="f-inp" id="psCardText" rows="3" maxlength="300" placeholder="Напишите несколько слов…"></textarea>
+          </div>
+        </div>
+
+        <div class="ps-block" id="psAddonsBlock">
+          <h3 class="ps-sub">Добавить к подарку</h3>
+          <div class="addons" id="psAddons"></div>
+        </div>
+      </div>
+    </div>
+    <div class="sheet-foot">
+      <button class="btn btn-primary btn-block" id="psAdd" type="button">
+        <span id="psAddLbl">Добавить в корзину</span><span class="btn-sum" id="psSum"></span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ CHECKOUT SHEET ============ -->
+<div class="sheet-wrap" id="coSheet" hidden>
+  <div class="sheet-ov" data-close></div>
+  <div class="sheet sheet-tall" role="dialog" aria-modal="true" aria-labelledby="coTtl">
+    <button class="sheet-x" type="button" data-close aria-label="Закрыть">×</button>
+    <div class="sheet-scroll">
+      <div class="co-body">
+        <h2 class="co-ttl" id="coTtl">Ваш заказ</h2>
+        <ul class="co-lines" id="coLines"></ul>
+
+        <h3 class="co-sub">Доставка</h3>
+        <div class="seg" role="radiogroup" aria-label="Способ получения" hidden>
+          <button type="button" class="seg-btn" role="radio" data-mode="d" id="modeD"><span>Доставка</span><small id="modeDNote"></small></button>
+          <button type="button" class="seg-btn" role="radio" data-mode="p" id="modeP"><span>Самовывоз</span><small>Москва</small></button>
+        </div>
+
+        <div class="fields">
+          <div class="f"><label class="f-lbl" for="fName">Ваше имя <b>*</b></label><input class="f-inp" id="fName" autocomplete="name" type="text"></div>
+          <div class="f"><label class="f-lbl" for="fPhone">Ваш телефон <b>*</b></label><input class="f-inp" id="fPhone" autocomplete="tel" type="tel" inputmode="tel" placeholder="+7 9XX XXX-XX-XX"></div>
+          <div class="f-row">
+            <div class="f"><label class="f-lbl" for="fRName">Имя получателя</label><input class="f-inp" id="fRName" type="text" placeholder="необязательно"></div>
+            <div class="f"><label class="f-lbl" for="fRPhone">Телефон получателя</label><input class="f-inp" id="fRPhone" type="tel" inputmode="tel" placeholder="необязательно"></div>
+          </div>
+          <div class="f" id="fAddrWrap"><label class="f-lbl" for="fAddr">Адрес доставки <b>*</b></label><input class="f-inp" id="fAddr" autocomplete="street-address" type="text" placeholder="Улица, дом, квартира"></div>
+
+          <div class="f">
+            <span class="f-lbl">Желаемое время</span>
+            <div class="days" id="days"></div>
+            <div class="slots" id="slots"></div>
+          </div>
+
+          <div class="f"><label class="f-lbl" for="fComment">Комментарий</label><textarea class="f-inp" id="fComment" rows="2" placeholder="Цвет ленты, особые пожелания…"></textarea></div>
+          <div class="f">
+            <span class="f-lbl">Оплата</span>
+            <div class="seg pay-seg" role="radiogroup" aria-label="Способ оплаты">
+              <button type="button" class="seg-btn is-on" role="radio" aria-checked="true" data-pay="cash">Наличными</button>
+              <button type="button" class="seg-btn" role="radio" aria-checked="false" data-pay="card">Безналичная</button>
+              <button type="button" class="seg-btn" role="radio" aria-checked="false" data-pay="transfer">Перевод</button>
+            </div>
+            <p class="f-hint" id="payHint">Оплата наличными при получении. Детали подтвердит менеджер.</p>
+          </div>
+
+          <label class="toggle">
+            <input type="checkbox" id="fSurprise">
+            <span class="toggle-ui" aria-hidden="true"></span>
+            <span class="toggle-lbl">Это сюрприз</span>
+          </label>
+        </div>
+
+        <div class="co-total">
+          <div class="co-rows" id="coRows"></div>
+          <div class="co-sum"><span>Итого</span><strong id="coSum">—</strong></div>
+        </div>
+        <label class="consent" for="fConsent">
+          <input type="checkbox" id="fConsent">
+          <span>Я даю <a href="../sweetybuket/soglasie.html" target="_blank" rel="noopener">согласие на обработку персональных данных</a> для оформления и доставки заказа. С <a href="../sweetybuket/politika.html" target="_blank" rel="noopener">политикой обработки персональных данных</a> ознакомлен(а).</span>
+        </label>
+        <p class="co-err" id="coErr" role="alert" hidden></p>
+        <div class="co-send" id="coSend" hidden>
+          <p class="co-send-ttl">Заказ готов к отправке</p>
+          <p class="co-send-txt">Нажмите кнопку ниже — Telegram откроется сразу с вашим заказом.</p>
+          <div class="co-send-btns" id="coSendBtns"></div>
+        </div>
+        <button class="co-clear" id="coClear" type="button">Очистить корзину</button>
+        <button class="co-clear" id="coForget" type="button">Забыть мои данные на этом устройстве</button>
+      </div>
+    </div>
+    <div class="sheet-foot">
+      <button class="btn btn-wa btn-block" id="waBtn" type="button">Отправить заказ в Telegram</button>
+    </div>
+  </div>
+</div>
+
+<div class="sheet-wrap" id="chooseSheet" hidden>
+  <div class="sheet-ov" data-choose-close></div>
+  <div class="sheet choose-sheet" role="dialog" aria-modal="true" aria-labelledby="chooseTtl">
+    <button class="sheet-x" type="button" data-choose-close aria-label="Закрыть">×</button>
+    <div class="co-body">
+      <h2 class="co-ttl" id="chooseTtl">Как хотите выбрать букет?</h2>
+      <p class="lead">Можно посмотреть каталог самостоятельно или попросить помощника подобрать варианты под повод и бюджет.</p>
+      <div class="choose-actions">
+        <a class="btn btn-light btn-block" href="#catalog" id="chooseSelf">Выбрать самому</a>
+        <a class="btn btn-ghost btn-block" href="https://t.me/Sweety_Buket_Bot?start=assistant" target="_blank" rel="noopener">Выбрать с помощником</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="note" id="note" role="status" aria-live="polite"></div>
+
+<script>window.SB_BASE = '../sweetybuket/';</script>
+<script src="../sweetybuket/assets/js/images.js?v=20261203-1"></script>
+<script src="../sweetybuket/assets/js/data.js?v=20261203-1"></script>
+<script>LF_DATA.CHANNELS.telegram = '995591244075'; LF_DATA.CHANNELS.phones = ['+995 591 24 40 75'];</script>
+<script src="../sweetybuket/assets/js/app.js?v=20261203-1"></script>
+</body>
+</html>
